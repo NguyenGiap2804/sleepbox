@@ -1,13 +1,13 @@
 @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600&display=swap");
 
 :root {
-  --yellow: #3137fd;
-  --black: #111;
-  --white: #fff;
-  --light-color: #666;
-  --light-bg: #eee;
-  --box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.1);
-  --border: 0.1rem solid rgba(0, 0, 0, 0.3);
+  --yellow: #e0b876;
+  --black: #ffffff;
+  --white: #0a0f18;
+  --light-color: #8b9bb4;
+  --light-bg: #121a28;
+  --box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.4);
+  --border: 0.1rem solid rgba(255, 255, 255, 0.05);
 }
 
 * {
@@ -473,10 +473,10 @@ section {
 }
 
 .projects {
-  background: var(--black);
+  background: var(--light-bg);
 
   .heading {
-    color: var(--white);
+    color: var(--black);
   }
 
   .box-container {
@@ -498,6 +498,7 @@ section {
           width: 100%;
           object-fit: cover;
           transition: 0.2s linear;
+          filter: brightness(0.7) grayscale(30%);
         }
       }
 
@@ -630,10 +631,10 @@ section {
 }
 
 .contact {
-  background: var(--black);
+  background: var(--light-bg);
 
   .heading {
-    color: var(--white);
+    color: var(--black);
   }
 
   .row {
